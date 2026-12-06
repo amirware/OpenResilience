@@ -1,4 +1,4 @@
-# OpenResilience
+[# OpenResilience
 
 ### Offline-First Emergency Coordination Infrastructure
 
@@ -423,3 +423,4 @@ We aim to build software that is technically rigorous, accessible to communities
 
 If you are interested in distributed systems, Go, emergency-response infrastructure, or open-source humanitarian technology, consider contributing to the project.
 
+](https://github.com/amirware/OpenResilience.git)
